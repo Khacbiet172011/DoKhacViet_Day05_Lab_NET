@@ -1,0 +1,59 @@
+﻿@model IEnumerable<dkvDay05Model.Models.dkvMember>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="dkvCreate">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.dkvMemberId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.dkvMemberUserName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.dkvMemberFullNameName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.dkvMemberPassword)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.dkvMemberEmail)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.dkvMemberId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.dkvMemberUserName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.dkvMemberFullNameName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.dkvMemberPassword)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.dkvMemberEmail)
+            </td>
+            <td>
+                @Html.ActionLink("Edit", "Edit", new { /* id=item.PrimaryKey */ }) |
+                @Html.ActionLink("Details", "Details", new { /* id=item.PrimaryKey */ }) |
+                @Html.ActionLink("Delete", "Delete", new { /* id=item.PrimaryKey */ })
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\dkvDay05Model",
+    "\\dkvDay05Model\\Controllers",
+    "\\dkvDay05Model\\Models",
+    "\\dkvDay05Model\\obj",
+    "\\dkvDay05Model\\Properties",
+    "\\dkvDay05Model\\Views",
+    "\\dkvDay05Model\\Views\\Home",
+    "\\dkvDay05Model\\Views\\dkvMember",
+    "\\dkvDay05Model\\Views\\Shared"
+  ],
+  "SelectedNode": "\\dkvDay05Model\\obj\\dkvDay05Model.csproj.nuget.dgspec.json",
+  "PreviewInSolutionExplorer": false
+}

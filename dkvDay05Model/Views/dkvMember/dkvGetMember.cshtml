@@ -1,0 +1,16 @@
+﻿
+@{
+ ViewData["Title"] = "Thông tin thành viên";
+// Chuyen doi kieu
+var dkvMember = @ViewBag.dkvMember as dkvDay05Model.Models. dkvMember;
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>MemberId: @ViewBag.dkvMember.dkvMemberId </p>
+<p>FullName:@dkvMember.dkvMemberFullNameName</p>
+<p>UserName: @dkvMember.dkvMemberUserName</p>
+<p>Password:@dkvMember.dkvMemberPassword</p>
+<p>email:@dkvMember.dkvMemberEmail</p>
+
+

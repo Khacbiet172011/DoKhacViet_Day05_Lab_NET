@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\dkvDay05Model.props" />
+</Project>

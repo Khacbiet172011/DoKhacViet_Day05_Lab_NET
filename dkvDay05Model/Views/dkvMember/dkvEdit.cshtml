@@ -1,0 +1,50 @@
+﻿@model dkvDay05Model.Models.dkvMember
+
+@{
+    ViewData["Title"] = "dkvEdit";
+}
+
+<h1>dkvEdit</h1>
+
+<h4>dkvMember</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="dkvEdit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="dkvMemberId" class="control-label"></label>
+                <input asp-for="dkvMemberId" class="form-control" />
+                <span asp-validation-for="dkvMemberId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="dkvMemberUserName" class="control-label"></label>
+                <input asp-for="dkvMemberUserName" class="form-control" />
+                <span asp-validation-for="dkvMemberUserName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="dkvMemberFullNameName" class="control-label"></label>
+                <input asp-for="dkvMemberFullNameName" class="form-control" />
+                <span asp-validation-for="dkvMemberFullNameName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="dkvMemberPassword" class="control-label"></label>
+                <input asp-for="dkvMemberPassword" class="form-control" />
+                <span asp-validation-for="dkvMemberPassword" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="dkvMemberEmail" class="control-label"></label>
+                <input asp-for="dkvMemberEmail" class="form-control" />
+                <span asp-validation-for="dkvMemberEmail" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
